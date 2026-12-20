@@ -9,6 +9,11 @@ from ..models.user import User
 router = APIRouter()
 
 
+@router.get("/hello")
+async def hello():
+    return {"detail": "hello"}
+
+
 @router.get(
     "/{user_id}",
     response_model=UserInfo,
