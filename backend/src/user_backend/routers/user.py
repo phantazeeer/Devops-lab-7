@@ -39,7 +39,7 @@ async def get_users():
         for user in db.scalars(q):
             users.append(UserInfo(
                 id=user.id,
-                name=user.name,
+                name=user.name + "error",
                 age=user.age,
                 male=user.male
             ))
